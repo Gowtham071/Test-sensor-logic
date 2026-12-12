@@ -1,0 +1,5 @@
+sample_id,timestamp,sensor,value,threshold,status,firmware_state,alert_flag,diagnostic_note
+SYN-VIOL-001,2026-01-03T10:00:00Z,voltage,-15,60,open,FAULT_CONSTRAINT_VIOLATION,1,"Constraint violation: voltage value -15.0 outside [0.0, 250.0]"
+SYN-VIOL-002,2026-01-03T11:00:00Z,pressure,45,50,open,FAULT_CONSTRAINT_VIOLATION,1,"Unsupported sensor channel 'pressure' (allowed: voltage, current, temperature)"
+SYN-VIOL-003,2026-01-03T12:00:00Z,temperature,160,55,pending,FAULT_CONSTRAINT_VIOLATION,1,"Constraint violation: temperature value 160.0 outside [-40.0, 150.0]"
+SYN-VIOL-004,2026-01-03T13:00:00Z,current,30,-5,open,FAULT_CONSTRAINT_VIOLATION,1,Constraint violation: threshold (-5.0) must be > 0

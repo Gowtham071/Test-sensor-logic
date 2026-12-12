@@ -1,0 +1,5 @@
+sample_id,timestamp,sensor,value,threshold,status
+SYN-VIOL-001,2026-01-03T10:00:00Z,voltage,-15,60,open
+SYN-VIOL-002,2026-01-03T11:00:00Z,pressure,45,50,open
+SYN-VIOL-003,2026-01-03T12:00:00Z,temperature,160,55,pending
+SYN-VIOL-004,2026-01-03T13:00:00Z,current,30,-5,open
